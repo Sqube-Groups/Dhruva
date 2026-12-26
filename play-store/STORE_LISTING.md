@@ -1,8 +1,8 @@
 # Dhruva: store listing
 
-**Title** (28 of 30)
+**Title** (26 of 30)
 
-    Dhruva: Compass, No Internet
+    Dhruva: True North Compass
 
 **Short description** (74 of 80)
 

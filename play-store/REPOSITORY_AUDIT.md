@@ -38,5 +38,5 @@
 
 ## Left as it is
 
-- The screen stays upright on phones. On tablets it turns, and the compass follows.
+- The screen stays upright on phones. On tablets it turns, and the app follows.
 - Texts are in English only.
