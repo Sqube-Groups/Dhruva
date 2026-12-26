@@ -1,0 +1,20 @@
+<resources>
+    <color name="icon_back">#0E0F12</color>
+    <style name="App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:colorAccent">#35D0BA</item>
+    </style>
+    <style name="Sheet" parent="android:Theme.Material.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.5</item>
+        <item name="android:windowCloseOnTouchOutside">true</item>
+        <item name="android:windowAnimationStyle">@style/Slide</item>
+        <item name="android:colorAccent">#35D0BA</item>
+    </style>
+    <style name="Slide">
+        <item name="android:windowEnterAnimation">@anim/up</item>
+        <item name="android:windowExitAnimation">@anim/down</item>
+    </style>
+</resources>
