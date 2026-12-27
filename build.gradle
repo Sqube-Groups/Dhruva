@@ -1,5 +1,5 @@
 plugins {
-    id 'com.android.application' version '8.13.2'
+    id 'com.android.application' version '9.5.3'
 }
 
 // Signing files stay outside the project: dhruva.p12 and password. See play-store/SIGNING_GUIDE.md.
@@ -66,5 +66,5 @@ java {
 
 dependencies {
     testImplementation 'junit:junit:4.13.2'
-    testImplementation 'org.json:json:20240303'
+    testImplementation 'org.json:json:20261213'
 }
